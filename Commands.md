@@ -1,47 +1,44 @@
 Commands are integral to the operation of any computing system, enabling users to execute specific actions or sets of actions. They are especially beneficial for improving workflow efficiency, automating tasks, and enhancing the overall user experience.
 
 ### Applications
-
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/5968afdb-77cb-48c3-8846-ca1834f3f94a)
-
 Application commands can be used to open or activate applications. By binding a single key or a combination of keys to an application, users can quickly access their frequently used applications. Should the application already be activated, Keyboard Cowboy will elevate all open windows to the top of the window stack within the current space. 
 
 If the application is situated in a separate space, Mission Control will guide you to the appropriate location. This feature also functions seamlessly with Stage Manager. It effortlessly transitions to the appropriate window group, with the 'appropriate' in this context being the top window of the application as per the macOS window stack. Typically, this refers to the document or window you engaged with prior to switching applications..
 
 Finally, if it resides on a different monitor, it will be activated, brought to the forefront, and prepared for your input.
 
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/5968afdb-77cb-48c3-8846-ca1834f3f94a)
+
 ### Interacting with application menu items
 
+If you want to use a menubar item that's part of the app's menu bar, you can easily do that with our menubar command. This command can also flip values on and off if the menu item's name changes when it's toggled. Plus, it lets you go as deep as you need to get to the stuff you want.
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/a6a948ed-54ff-4a41-a266-169b87aad4e8)
 
-If you want to use a menubar item that's part of the app's menu bar, you can easily do that with our menubar command. This command can also flip values on and off if the menu item's name changes when it's toggled. Plus, it lets you go as deep as you need to get to the stuff you want.
-
 ### Opening URL's
-
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/6ea8cca6-d341-4790-bb51-78d5b91e10cd)
 
 URL commands can be used to open web pages or other web-based resources. You can decide which browser you want the URL to open in.
 
 If you're using Safari and you've already got the website you want open, the Safari window will pop right up. Plus, it'll switch between tabs for you without any hassle.
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/6ea8cca6-d341-4790-bb51-78d5b91e10cd)
 
 ### Files & Folders
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/91092e0e-a3c8-430f-beca-049a0f70a2be)
-
 When choosing folders or files to open, you have the option to designate a specific application to open the selected file. If you refrain from setting this option, macOS will automatically utilize the default application associated with that file type.
 
-The Open Command feature is super handy when you want to quickly get to places you often use, like the Applications, iCloud, Developer, or Downloads folder.
+The Open Command feature is super handy when you want to quickly get to places you often use, like the Applications, Home, iCloud, Developer, or Downloads folder.
+
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/91092e0e-a3c8-430f-beca-049a0f70a2be)
 
 ### Keyboard shortcuts
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/cef3f3a1-0023-4095-a059-b23a9fc28130)
-
 You can pretend to press a bunch of keyboard shortcuts with the Keyboard Shortcut command. Just one tap or a series of them can set off a whole bunch of keystrokes, all prepped up to do the heavy lifting for you.
 
-### Shortcuts
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/cef3f3a1-0023-4095-a059-b23a9fc28130)
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/28de7f12-0f62-4cc7-a34c-bac7996d6afc)
+### Shortcuts
 
 Apple's Shortcuts app is pretty much a superhero of an app, and Keyboard Cowboy? Well, it's like its trusty sidekick, always ready to lend a hand. 
 
 Keyboard Cowboy is all set and ready to run all your cool shortcuts.
+
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/28de7f12-0f62-4cc7-a34c-bac7996d6afc)
