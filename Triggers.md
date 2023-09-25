@@ -12,6 +12,8 @@ Triggers in Keyboard Cowboy are essentially commands that are waiting to be acti
 ## Keyboard Shortcut Triggers
 Keyboard shortcut triggers are sequences of keystrokes that activate specific workflows when executed in the correct order. This feature offers flexibility as it allows users to define global single keystroke triggers or more complex sequences tailored to their specific needs.
 
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/4e3e1ec6-315c-42ab-aa19-9e129d564817)
+
 ### Passthrough Feature
 Keyboard Cowboy offers a unique feature known as 'passthrough'. When a keyboard shortcut trigger is marked as passthrough, the event that follows will always reach the system events handler. This means that Keyboard Cowboy will not intercept the event and prevent it from moving forward.
 
@@ -20,6 +22,8 @@ Another feature of Keyboard Cowboy is the 'Hold for X seconds' function. This fe
 
 ## Application Triggers
 Application triggers in Keyboard Cowboy work as an automation tool. Depending on your configuration, these triggers can automatically run when you launch or quit an application, or when an application becomes the front-most application on your screen.
+
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/42713c83-47fe-4d53-9f19-2a863f3f9d3e)
 
 Support is available for adding multiple applications as triggers.
 
