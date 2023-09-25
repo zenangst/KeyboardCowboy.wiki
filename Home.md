@@ -1,5 +1,6 @@
-Welcome to the KeyboardCowboy wiki!
+# Keyboard Cowboy 3
 
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/App/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png?raw=true" alt="Keyboard Cowboy Icon" width="20%" align="right" />
 This is a work in progress.
 Content will be added over time.
 
