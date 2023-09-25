@@ -1,6 +1,4 @@
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/App/Resources/Assets.xcassets/AppIcon.appiconset/icon_256x256.png?raw=true" alt="Keyboard Cowboy Icon" width="20%" align="right" />
-This is a work in progress.
-Content will be added over time.
+![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/baebaa46-246e-45b4-97fd-0019be2a5450)
 
 ## Overview
 - [Groups](https://github.com/zenangst/KeyboardCowboy/wiki/Groups)
