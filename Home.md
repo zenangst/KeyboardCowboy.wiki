@@ -19,7 +19,7 @@
 - [Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands)
   - [Applications](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#applications)
   - [Interacting with application menu items](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#interacting-with-application-menu-items)
-  - [Opening URL's](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#opening-urls)
+  - [URLs](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#urls)
   - [Files & Folders](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#files--folders)
   - [Keyboard shortcuts](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#keyboard-shortcuts)
   - [Shortcuts](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#shortcuts)
