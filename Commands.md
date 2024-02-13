@@ -62,3 +62,7 @@ The type command is there to input text for you. It can be used to input text in
 <img width="822" alt="image" src="https://github.com/zenangst/KeyboardCowboy/assets/57446/a234ba09-e6c0-44a1-87b3-db7c55bca158">
 
 ### Macros
+
+In Keyboard Cowboy, a macro is a tool that enables you to capture and store a series of keystrokes or workflow actions that streamline repetitive tasks. Initiating the recording process is as simple as pressing the record button. Following this, select a keyboard shortcut to which your new macro will be assigned. Commence your desired operations—be it running workflows or tapping various keys. Once you’ve completed the recording, press the initial key used to start the process to conclude the session. Your tailor-made macro is now saved to the designated shortcut key, ready for use at your command.
+
+It’s important to note that macros in Keyboard Cowboy are designed with a temporary nature in mind; they reside only in your in memory. Should you reboot your computer or restart Keyboard Cowboy, you will be greeted with a clean slate, as all macros will be cleared.
