@@ -60,3 +60,5 @@ Both variations support either having the script run inline or you can point to 
 The type command is there to input text for you. It can be used to input text into a text field, a search field, or a text area. Or write an email signature. It can be configured with two options, either `typing` or `instant`, which are both pretty self-explanatory.
 
 <img width="822" alt="image" src="https://github.com/zenangst/KeyboardCowboy/assets/57446/a234ba09-e6c0-44a1-87b3-db7c55bca158">
+
+### Macros
