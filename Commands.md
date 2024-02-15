@@ -66,3 +66,31 @@ The type command is there to input text for you. It can be used to input text in
 In Keyboard Cowboy, a macro is a tool that enables you to capture and store a series of keystrokes or workflow actions that streamline repetitive tasks. Initiating the recording process is as simple as pressing the record button. Following this, select a keyboard shortcut to which your new macro will be assigned. Commence your desired operations—be it running workflows or tapping various keys. Once you’ve completed the recording, press the initial key used to start the process to conclude the session. Your tailor-made macro is now saved to the designated shortcut key, ready for use at your command.
 
 It’s important to note that macros in Keyboard Cowboy are designed with a temporary nature in mind; they reside only in your in memory. Should you reboot your computer or restart Keyboard Cowboy, you will be greeted with a clean slate, as all macros will be cleared.
+
+### System Commands
+
+System commands are used to execute system-level actions, such as moving focus between open windows, showing the desktop, minimizing all open windows or invoking Mission Control.
+
+There are a couple of different `Move Focus to Window` commands.
+The first pair is `Move Focus to Next Window of Active Application` and `Move Focus to Previous Window of Active Application`. These commands will move the focus to the next or previous window of the active application, respectively.
+
+The second pair is `Move Focus to Next Window` and `Move Focus to Previous Window`. These commands will move the focus to the next or previous window, regardless of the application. But it only applies to visible windows, meaning that if you use Stage Manager, windows are that are not apart of the current stage are not included.
+
+Last but not least, we have the `Move Focus to Next Window (All Windows)` and `Move Focus to Previous Window (All Windows)`. These commands will move the focus to the next or previous window, regardless of the application. It includes all windows, even those that are hidden or minimized that is a part of the current Space.
+
+All the next and previous commands wrap around, so if you get to the end of the collection, it will wrap around to the beginning.
+That way, you can easily just tap away at the keys until you find the window you're looking for.
+
+Here is a list of all available system commands:
+
+- Activate Last Application
+- Application Windows (Mission Control)
+- Minimize All Open Windows
+- Mission Control
+- Move Focus to Next Window of Active Application
+- Move Focus to Preovus Window of Active Application
+- Move Focus to Next Window
+- Move Focus to Previous Window
+- Move Focus to Next Window (All Windows)
+- Move Focus to Previous Window (All Windows)
+- Show Desktop

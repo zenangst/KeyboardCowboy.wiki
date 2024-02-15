@@ -25,3 +25,5 @@
   - [Shortcuts Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#shortcuts-commands)
   - [Script Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#scripts-commands)
   - [Type Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#type-commands)
+  - [Macro Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#macros)
+  - [System Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#system-commands)
