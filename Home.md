@@ -1,4 +1,6 @@
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/baebaa46-246e-45b4-97fd-0019be2a5450)
+<div align="center">
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/bento_1024.png?raw=true" width="100%" alt="Application image" align="center" />
+</div>
 
 ## Overview
 - [Groups](https://github.com/zenangst/KeyboardCowboy/wiki/Groups)
