@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/bento_1024.png?raw=true" width="100%" alt="Application image" align="center" />
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Bento.png?raw=true" width="100%" alt="Application image" align="center" />
 </div>
 
 ## Overview
