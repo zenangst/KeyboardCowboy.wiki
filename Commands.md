@@ -93,4 +93,9 @@ Here is a list of all available system commands:
 - Move Focus to Previous Window
 - Move Focus to Next Window (All Windows)
 - Move Focus to Previous Window (All Windows)
+- Move Focus to Window Upwards
+- Move Focus to Window on Left
+- Move Focus to Window on Right
+- Move Focus to Window Downwards
+
 - Show Desktop
