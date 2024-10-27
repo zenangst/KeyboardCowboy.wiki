@@ -3,7 +3,7 @@ Commands are integral to the operation of any computing system, enabling users t
 ### Application Commands
 Application Commands can be used to open, close, hide, unhide activate or peek at applications. By binding a single key or a combination of keys to an application, users can quickly access their frequently used applications. Should the application already be activated, Keyboard Cowboy will elevate all open windows to the top of the window stack within the current space. 
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppPeek.png?raw=true" alt="Workspaces Icon" align="left" />When using `Peek` as the action, it will work like the normal `Open` action, with one small additional feature. If the user holds the keyboard shortcut longer than one second, the application will hide again when the keys are released.
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppPeek.png?raw=true" width="24", height="24" alt="Workspaces Icon" align="left" />When using `Peek` as the action, it will work like the normal `Open` action, with one small additional feature. If the user holds the keyboard shortcut longer than one second, the application will hide again when the keys are released.
 
 If the application is situated in a separate space, Mission Control will guide you to the appropriate location. This feature also functions seamlessly with Stage Manager. It effortlessly transitions to the appropriate window group, with the 'appropriate' in this context being the top window of the application as per the macOS window stack. Typically, this refers to the document or window you engaged with prior to switching applications.
 
@@ -42,14 +42,14 @@ When used in a serial workflow, it waits until the application is fully launched
 
 #### App Focus
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppFocus.png?raw=true" alt="AppFocus Icon" align="left" />Turn your focus onto a specific app by bringing all of its open windows to the front and optionally hiding other windows. Think of it as Workspaces but for a single application. This feature also supports window tiling.
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppFocus.png?raw=true" width="24", height="24" alt="AppFocus Icon" align="left" />Turn your focus onto a specific app by bringing all of its open windows to the front and optionally hiding other windows. Think of it as Workspaces but for a single application. This feature also supports window tiling.
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
 
 #### Workspaces
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/Workspaces.png?raw=true" alt="Workspaces Icon" align="left" />Bundle a collection of apps together and place them prominently in the front and center of the screen, while also arranging them according to your personal preference. Additionally, you have the option to conceal any other applications that are currently visible on the active screen. However, this feature does not affect apps on other screens.
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/Workspaces.png?raw=true"  width="24", height="24" alt="Workspaces Icon" align="left" />Bundle a collection of apps together and place them prominently in the front and center of the screen, while also arranging them according to your personal preference. Additionally, you have the option to conceal any other applications that are currently visible on the active screen. However, this feature does not affect apps on other screens.
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
@@ -156,7 +156,7 @@ Here is a list of all available system commands:
 
 ### Window Tiling
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/WindowTiling.png?raw=true" alt="Workspaces Icon" align="left" />macOS Sequoia has a built-in window tiling feature that's pretty cool, but it could be improved. Sometimes, when you don't have enough windows to fit the tiling mode, you don't get the desired result. Keyboard Cowboy comes to the rescue! It analyzes how many windows you have open and suggests the best tiling mode to use.
+<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/WindowTiling.png?raw=true" width="24", height="24" alt="Workspaces Icon" align="left" />macOS Sequoia has a built-in window tiling feature that's pretty cool, but it could be improved. Sometimes, when you don't have enough windows to fit the tiling mode, you don't get the desired result. Keyboard Cowboy comes to the rescue! It analyzes how many windows you have open and suggests the best tiling mode to use.
 
 Example:
 
