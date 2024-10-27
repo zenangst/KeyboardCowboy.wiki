@@ -29,3 +29,5 @@
   - [Type Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#type-commands)
   - [Macro Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#macros)
   - [System Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#system-commands)
+  - [Window Navigation Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#window-navigation-commands)
+  - [Window Tiling Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#window-tiling-commands)

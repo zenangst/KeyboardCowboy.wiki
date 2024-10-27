@@ -131,6 +131,8 @@ Here is a list of all available system commands:
 - Mission Control
 - Show Desktop
 
+### Window Navigation Commands
+
 #### Next & Previous Window Navigation 
 
 - Move Focus to Next Window of Active Application
@@ -154,7 +156,7 @@ Here is a list of all available system commands:
 - Move Focus to Lower Right Quarter
 - Move Focus to Window in Center
 
-### Window Tiling
+### Window Tiling Commands
 
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/WindowTiling.png?raw=true" width="24" height="24" alt="Workspaces Icon" align="left" />macOS Sequoia has a built-in window tiling feature that's pretty cool, but it could be improved. Sometimes, when you don't have enough windows to fit the tiling mode, you don't get the desired result. Keyboard Cowboy comes to the rescue! It analyzes how many windows you have open and suggests the best tiling mode to use.
 
