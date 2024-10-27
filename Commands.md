@@ -44,8 +44,7 @@ When used in a serial workflow, it waits until the application is fully launched
 
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppFocus.png?raw=true" width="24" height="24" alt="AppFocus Icon" align="left" />Turn your focus onto a specific app by bringing all of its open windows to the front and optionally hiding other windows. Think of it as Workspaces but for a single application. This feature also supports window tiling.
 
-<img width="822" alt="image" src="https://github.com/user-attachments/assets/ecce2a7a-7df2-4d63-81d9-9b453d11160e">
-
+<img width="822" alt="image" src="https://github.com/user-attachments/assets/3d67182f-b8c8-4d33-bdfd-065fc235017f">
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
@@ -54,7 +53,7 @@ When used in a serial workflow, it waits until the application is fully launched
 
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/Workspaces.png?raw=true"  width="24" height="24" alt="Workspaces Icon" align="left" />Bundle a collection of apps together and place them prominently in the front and center of the screen, while also arranging them according to your personal preference. Additionally, you have the option to conceal any other applications that are currently visible on the active screen. However, this feature does not affect apps on other screens.
 
-<img width="822" alt="image" src="https://github.com/user-attachments/assets/3d67182f-b8c8-4d33-bdfd-065fc235017f">
+<img width="822" alt="image" src="https://github.com/user-attachments/assets/ecce2a7a-7df2-4d63-81d9-9b453d11160e">
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
