@@ -8,7 +8,7 @@ Are a fundamental feature designed to streamline your workflow. They serve as a 
 Groups are not just about organization. They're deeply integrated into the core of the Keyboard Cowboy application. One of their key features is the ability to be linked to a specific application. This means that when you bring an application to the forefront, all the workflows within its associated group are activated.
 This unique feature allows your keybindings to adapt based on your current context or active application. 
 
-For example, imagine you've assigned the combination of the function key and the letter 'E' to open your favorite editor. With Groups, you can reassign this key sequence to perform a different task when the editor is the active application. This could be anything from cycling through windows of the active application to opening a specific file.
+For example, imagine you've assigned the combination of the function key and the letter 'E' to open your favorite editor. With Groups, you can reassign this key sequence to perform a different task when the editor is the active application. This could be anything from cycling through windows of the active application to opening a specific file. (Groups that are tied to one or more applications are prioritised over groups with no application constraint.)
 
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/214e5211-0327-46a6-bf02-7ed149d08f0d)
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/1105da86-02d0-45c6-a0e0-844a789bb03a)
