@@ -9,23 +9,29 @@ Unique features include a 'passthrough' function, which allows events to reach t
 ## Triggers
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Triggers/TriggersIconView.png?raw=true" alt="Trigger icon" align="left" />Triggers in Keyboard Cowboy are essentially commands that are waiting to be activated. There are two main types of triggers: keyboard shortcut triggers and application triggers.
 
-## Keyboard Shortcut Triggers
+### Keyboard Shortcut Triggers
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Triggers/KeyboardIconView.png?raw=true" alt="Keyboard Icon" align="left" />Keyboard shortcut triggers are sequences of keystrokes that activate specific workflows when executed in the correct order. This feature offers flexibility as it allows users to define global single keystroke triggers or more complex sequences tailored to their specific needs.
 
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/4e3e1ec6-315c-42ab-aa19-9e129d564817)
 
-### Passthrough Feature
+#### Passthrough Feature
 Keyboard Cowboy offers a unique feature known as 'passthrough'. When a keyboard shortcut trigger is marked as passthrough, the event that follows will always reach the system events handler. This means that Keyboard Cowboy will not intercept the event and prevent it from moving forward.
 
-### Hold for X Seconds
+#### Hold for X Seconds
 Another feature of Keyboard Cowboy is the 'Hold for X seconds' function. This feature requires the user to hold down the keyboard shortcut for a specified number of seconds before the workflow is executed. This adds an extra layer of verification to ensure that the workflow is not activated accidentally.
 
-## Application Triggers
+### Application Triggers
 <img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Triggers/GenericAppIconView.png?raw=true" alt="Trigger icon" align="left" />Application triggers in Keyboard Cowboy work as an automation tool. Depending on your configuration, these triggers can automatically run when you launch or quit an application, or when an application becomes the front-most application on your screen.
 
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/42713c83-47fe-4d53-9f19-2a863f3f9d3e)
 
 Support is available for adding multiple applications as triggers.
+
+### Snippet Triggers
+
+Snippet triggers are sequences of characters that activate specific workflows when typed.
+
+![Screenshot 2025-02-20 at 12 59 36](https://github.com/user-attachments/assets/15fce41e-6f58-4453-a9ab-abea593b4ea0)
 
 ### Future Developments
 Keyboard Cowboy is continuously evolving, with plans to introduce more contextual triggers in the future. This will further enhance the user's ability to customize their workflows and improve their overall productivity.
