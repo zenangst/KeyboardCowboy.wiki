@@ -3,7 +3,7 @@ Commands are integral to the operation of any computing system, enabling users t
 ### Application Commands
 Application Commands can be used to open, close, hide, unhide activate or peek at applications. By binding a single key or a combination of keys to an application, users can quickly access their frequently used applications. Should the application already be activated, Keyboard Cowboy will elevate all open windows to the top of the window stack within the current space. 
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Icons/AppPeek.png?raw=true" width="24" height="24" alt="Workspaces Icon" align="left" />When using `Peek` as the action, it will work like the normal `Open` action, with one small additional feature. If the user holds the keyboard shortcut longer than one second, the application will hide again when the keys are released.
+When using `Peek` as the action, it will work like the normal `Open` action, with one small additional feature. If the user holds the keyboard shortcut longer than one second, the application will hide again when the keys are released.
 
 If the application is situated in a separate space, Mission Control will guide you to the appropriate location. This feature also functions seamlessly with Stage Manager. It effortlessly transitions to the appropriate window group, with the 'appropriate' in this context being the top window of the application as per the macOS window stack. Typically, this refers to the document or window you engaged with prior to switching applications.
 
