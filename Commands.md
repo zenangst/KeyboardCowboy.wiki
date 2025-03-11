@@ -36,24 +36,23 @@ When used in a serial workflow, it waits until the application is fully launched
 > fn-t activates Terminal, in any other app
 > fn-t hides Terminal when it is the frontmost application
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/5968afdb-77cb-48c3-8846-ca1834f3f94a)
+![Application Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/ApplicationCommand.png?raw=true)
 
 ### Bundled Commands
 
 #### App Focus
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppFocus.png?raw=true" width="24" height="24" alt="AppFocus Icon" align="left" />Turn your focus onto a specific app by bringing all of its open windows to the front and optionally hiding other windows. Think of it as Workspaces but for a single application. This feature also supports window tiling.
-
-<img width="822" alt="image" src="https://github.com/user-attachments/assets/3d67182f-b8c8-4d33-bdfd-065fc235017f">
+Turn your focus onto a specific app by bringing all of its open windows to the front and optionally hiding other windows. Think of it as Workspaces but for a single application. This feature also supports window tiling.
+![App Focus Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/AppFocusCommand.png?raw=true)
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
 
 #### Workspaces
 
-<img src="https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/Workspaces.png?raw=true"  width="24" height="24" alt="Workspaces Icon" align="left" />Bundle a collection of apps together and place them prominently in the front and center of the screen, while also arranging them according to your personal preference. Additionally, you have the option to conceal any other applications that are currently visible on the active screen. However, this feature does not affect apps on other screens.
+Bundle a collection of apps together and place them prominently in the front and center of the screen, while also arranging them according to your personal preference. Additionally, you have the option to conceal any other applications that are currently visible on the active screen. However, this feature does not affect apps on other screens.
 
-<img width="822" alt="image" src="https://github.com/user-attachments/assets/ecce2a7a-7df2-4d63-81d9-9b453d11160e">
+![Workspaces Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/WorkspacesCommand.png?raw=true)
 
 > [!IMPORTANT]
 > Window Tiling is exclusive to macOS Sequoia.
@@ -61,14 +60,15 @@ When used in a serial workflow, it waits until the application is fully launched
 ### Menu Bar Commands
 
 If you want to use a menubar item that's part of the app's menu bar, you can easily do that with our menubar command. This command can also flip values on and off if the menu item's name changes when it's toggled. Plus, it lets you go as deep as you need to get to the stuff you want.
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/a6a948ed-54ff-4a41-a266-169b87aad4e8)
+
+![MenuBar Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/MenuBarCommand.png?raw=true)
 
 ### URL Commands
 
 URL commands can be used to open web pages or other web-based resources. You can decide which browser you want the URL to open in.
 
 If you're using Safari and you've already got the website you want open, the Safari window will pop right up. Plus, it'll switch between tabs for you without any hassle.
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/6ea8cca6-d341-4790-bb51-78d5b91e10cd)
+![URL Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/URLCommand.png?raw=true)
 
 ### Open Commands
 
@@ -76,13 +76,14 @@ When choosing folders or files to open, you have the option to designate a speci
 
 The Open Command feature is super handy when you want to quickly get to places you often use, like the Applications, Home, iCloud, Developer, or Downloads folder.
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/91092e0e-a3c8-430f-beca-049a0f70a2be)
+![Open Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/OpenCommand.png?raw=true)
 
 ### Keyboard Shortcuts Commands
 
 You can pretend to press a bunch of keyboard shortcuts with the Keyboard Shortcut command. Just one tap or a series of them can set off a whole bunch of keystrokes, all prepped up to do the heavy lifting for you.
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/cef3f3a1-0023-4095-a059-b23a9fc28130)
+![Keyboard Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/KeyboardCommand.png?raw=true)
+
 
 ### Shortcuts Commands
 
@@ -90,7 +91,7 @@ Apple's Shortcuts app is pretty much a superhero of an app, and Keyboard Cowboy?
 
 Keyboard Cowboy is all set and ready to run all your cool shortcuts.
 
-![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/28de7f12-0f62-4cc7-a34c-bac7996d6afc)
+![Shortcuts Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/ShortcutsCommand.png?raw=true)
 
 ### Scripts Commands
 
@@ -98,13 +99,13 @@ Scripts are a powerful way to automate tasks. We provide support for executing A
 
 Both variations support either having the script run inline or you can point to a script on the file system.
 
-<img width="822" alt="image" src="https://github.com/zenangst/KeyboardCowboy/assets/57446/9d2116cf-3a4b-4de8-ac4c-29fccb410186">
+![Script Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/ScriptCommand.png?raw=true)
 
 ### Type Commands
 
 The type command is there to input text for you. It can be used to input text into a text field, a search field, or a text area. Or write an email signature. It can be configured with two options, either `typing` or `instant`, which are both pretty self-explanatory.
 
-<img width="822" alt="image" src="https://github.com/zenangst/KeyboardCowboy/assets/57446/a234ba09-e6c0-44a1-87b3-db7c55bca158">
+![Type Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/TypeCommand.png?raw=true)
 
 ### Macros
 
@@ -172,8 +173,6 @@ Activating `Quarters` with:
 2. windows will use `Left & Right`
 3. windows will use `Left & Quarters`
 4. windows will use `Quarters`
-
-<img width="822" alt="image" src="https://github.com/user-attachments/assets/c90c8368-5390-4e02-89d0-79550b8ec7ef">
 
 **List of available commands**
 
