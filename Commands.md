@@ -101,6 +101,10 @@ Both variations support either having the script run inline or you can point to 
 
 ![Script Command](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Commands/ScriptCommand.png?raw=true)
 
+Note that [shebangs](https://en.wikipedia.org/wiki/Shebang_(Unix)) are respected, so you can use any interpreter you have installed for your scripts.
+
+![Shebang usage](https://github.com/user-attachments/assets/f3cf5758-b268-4d87-9e6a-17680fb61c29)
+
 ### Type Commands
 
 The type command is there to input text for you. It can be used to input text into a text field, a search field, or a text area. Or write an email signature. It can be configured with two options, either `typing` or `instant`, which are both pretty self-explanatory.
