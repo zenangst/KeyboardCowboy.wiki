@@ -14,6 +14,14 @@ Unique features include a 'passthrough' function, which allows events to reach t
 
 ![image](https://github.com/zenangst/KeyboardCowboy/assets/57446/4e3e1ec6-315c-42ab-aa19-9e129d564817)
 
+#### Allow Repeat
+
+This option indicates whether the command should be repeated if the key is held down. It can be useful for enabling keyboard rebindings.
+
+#### Keep Last Partial Match
+
+If you have multiple shortcuts that start with the same sequence and you enable 'Keep Last Partial Match', it'll keep that as the path for shortcuts until you release all the modifiers. So, as long as you keep the modifiers pressed, you can run the commands that are bundled together.
+
 #### Passthrough Feature
 Keyboard Cowboy offers a unique feature known as 'passthrough'. When a keyboard shortcut trigger is marked as passthrough, the event that follows will always reach the system events handler. This means that Keyboard Cowboy will not intercept the event and prevent it from moving forward.
 
