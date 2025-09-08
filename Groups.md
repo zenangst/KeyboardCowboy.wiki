@@ -1,6 +1,6 @@
 Groups in the Keyboard Cowboy application are a formidable tool for both beginner and advanced users. They provide a user-friendly approach to manage and customize your workflows, making your tasks more streamlined and your user experience more satisfying.
 
-Are a fundamental feature designed to streamline your workflow. They serve as a virtual organizer, allowing you to categorize your commands, scripts, files, or folders. Whether you're launching applications or switching between them, Groups are here to make your life easier.
+Groups are a fundamental feature designed to streamline your workflow. They serve as a virtual organizer, allowing you to categorize your commands, scripts, files, or folders. Whether you're launching applications or switching between them, Groups are here to make your life easier.
 
 ![Group](https://github.com/zenangst/KeyboardCowboy/blob/main/Assets/Wiki/Groups/GroupWindow.png?raw=true)
 
