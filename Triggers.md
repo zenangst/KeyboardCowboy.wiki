@@ -22,6 +22,16 @@ This option indicates whether the command should be repeated if the key is held 
 
 If you have multiple shortcuts that start with the same sequence and you enable 'Keep Last Partial Match', it'll keep that as the path for shortcuts until you release all the modifiers. So, as long as you keep the modifiers pressed, you can run the commands that are bundled together.
 
+#### Leader Key
+The Leader Key in Keyboard Cowboy is inspired by Vim’s mapleader concept.
+
+Instead of triggering a shortcut immediately when a key combination is pressed, you can define a leader key that acts as a prefix — a short entry point that waits for a sequence of keys.
+If the correct sequence is typed within the timeout, the associated shortcut is invoked.
+
+If the timeout expires without a match, Keyboard Cowboy emits the leader key itself as a normal keyboard event, allowing the key to function normally in regular typing contexts.
+
+You can have as many leader keys as you like.
+
 #### Passthrough Feature
 Keyboard Cowboy offers a unique feature known as 'passthrough'. When a keyboard shortcut trigger is marked as passthrough, the event that follows will always reach the system events handler. This means that Keyboard Cowboy will not intercept the event and prevent it from moving forward.
 
