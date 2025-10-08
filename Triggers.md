@@ -32,6 +32,9 @@ If the timeout expires without a match, Keyboard Cowboy emits the leader key its
 
 You can have as many leader keys as you like.
 
+> [!NOTE]
+> The timeout in Keyboard Shortcut is a lot lower than in vim (250ms) and is currently not configurable.
+
 #### Passthrough Feature
 Keyboard Cowboy offers a unique feature known as 'passthrough'. When a keyboard shortcut trigger is marked as passthrough, the event that follows will always reach the system events handler. This means that Keyboard Cowboy will not intercept the event and prevent it from moving forward.
 
