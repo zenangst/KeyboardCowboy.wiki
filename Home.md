@@ -34,3 +34,9 @@
   - [System Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#system-commands)
   - [Window Navigation Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#window-navigation-commands)
   - [Window Tiling Commands](https://github.com/zenangst/KeyboardCowboy/wiki/Commands#window-tiling-commands)
+
+## Configuration
+
+Keyboard Cowboy stores its configuration in `~/.config/keyboardcowboy/`.
+
+The main configuration file is `~/.config/keyboardcowboy/config.json`. Each time the application updates, Keyboard Cowboy also creates a backup of the configuration in `~/.config/keyboardcowboy/backups/`, using filenames such as `config.2712.json`, where the trailing digits represent the build number of the version that created the backup.
